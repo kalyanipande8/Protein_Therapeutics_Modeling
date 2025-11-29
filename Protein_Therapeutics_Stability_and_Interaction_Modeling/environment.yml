@@ -1,0 +1,17 @@
+name: protein-therapeutics
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - biopython
+  - mdtraj
+  - mdanalysis
+  - openmm
+  - jupyter
+  - pytest
